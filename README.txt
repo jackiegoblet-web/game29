@@ -1,0 +1,1 @@
+V24 approved integration build. Preserves the approved basket, avatar, silk, physics, multiplayer, story transition and vortex behaviour. Changes are limited to: approved structural-web Intro Scene 6, clean signed-off peril cutouts and placements, 50px peril hotspots, and the approved 60-second whimsical atmospheric gameplay score.
